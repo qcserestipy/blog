@@ -1,7 +1,7 @@
 ---
 title: "Observability on 16 Gigabytes"
 date: 2026-12-09T12:00:00+01:00
-draft: true
+draft: false
 hidemeta: false
 comments: false
 description: "Running the full Grafana stack — Mimir, Loki, Alloy — on a single small node"

@@ -1,7 +1,7 @@
 ---
 title: "Exposing a Home Lab to the Internet"
 date: 2026-12-09T11:00:00+01:00
-draft: true
+draft: false
 hidemeta: false
 comments: false
 description: "Traefik, Route53, Let's Encrypt — and why my TLS secrets live in Git"

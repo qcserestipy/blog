@@ -1,7 +1,7 @@
 ---
 title: "The Day the Timers Died"
 date: 2026-12-09T15:00:00+01:00
-draft: true
+draft: false
 hidemeta: false
 comments: false
 description: "Debugging a silent Argo CD regression, and why the fleet is webhook-driven now"

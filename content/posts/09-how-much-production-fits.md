@@ -1,7 +1,7 @@
 ---
 title: "How Much Production Actually Fits?"
 date: 2026-12-09T17:00:00+01:00
-draft: true
+draft: false
 hidemeta: false
 comments: false
 description: "Grading the experiment: what transferred, what didn't, and what 'production-grade' means at home"

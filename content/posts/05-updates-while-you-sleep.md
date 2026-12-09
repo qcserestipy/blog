@@ -1,7 +1,7 @@
 ---
 title: "Updates While You Sleep"
 date: 2026-12-09T13:00:00+01:00
-draft: true
+draft: false
 hidemeta: false
 comments: false
 description: "Renovate and Argo CD Image Updater: dependency automation with guardrails"

@@ -1,7 +1,7 @@
 ---
 title: "Certificates That Renew Themselves"
 date: 2026-12-09T16:00:00+01:00
-draft: true
+draft: false
 hidemeta: false
 comments: false
 description: "Zero-touch TLS with GitHub Actions, OIDC federation, and the GitOps loop"

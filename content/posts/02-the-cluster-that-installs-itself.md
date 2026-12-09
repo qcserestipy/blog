@@ -1,7 +1,7 @@
 ---
 title: "The Cluster That Installs Itself"
 date: 2026-12-09T10:00:00+01:00
-draft: true
+draft: false
 hidemeta: false
 comments: false
 description: "Bootstrapping a self-managing Argo CD on a single Mac Mini"
